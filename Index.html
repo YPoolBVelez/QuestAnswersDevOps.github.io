@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps & SRE Interview | 600+ preguntas técnicas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="header">
+    <div class="logo">
+        <h1>🏆 <span>DevOps & SRE</span> Interview Prep</h1>
+        <div style="font-size: 0.75rem;">600+ preguntas únicas (sin IA)</div>
+    </div>
+    <div class="controls">
+        <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchInput" placeholder="Buscar pregunta..."></div>
+        <select id="categorySelect" class="category-filter"><option value="all">Todas</option></select>
+        <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i> Modo oscuro</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="stats" id="stats"></div>
+    <div class="categories" id="categories"></div>
+    
+    <!-- Sección para agregar nueva pregunta manualmente -->
+    <div class="add-section">
+        <h3><i class="fas fa-plus-circle"></i> Agregar nueva pregunta (manual)</h3>
+        <div class="add-form">
+            <div class="form-row">
+                <input type="text" id="newQuestion" placeholder="Escribe tu pregunta técnica..." autocomplete="off">
+                <select id="newCategory">
+                    <option value="Troubleshooting">Troubleshooting</option>
+                    <option value="Kubernetes">Kubernetes</option>
+                    <option value="Docker">Docker</option>
+                    <option value="CI/CD">CI/CD</option>
+                    <option value="Terraform/IaC">Terraform/IaC</option>
+                    <option value="SRE & Reliability">SRE & Reliability</option>
+                    <option value="DevOps">DevOps</option>
+                    <option value="Linux & Scripting">Linux & Scripting</option>
+                    <option value="Networking">Networking</option>
+                    <option value="Monitoring & Observability">Monitoring & Observability</option>
+                    <option value="DevSecOps">DevSecOps</option>
+                    <option value="Cloud (AWS)">Cloud (AWS)</option>
+                    <option value="Cloud (Azure)">Cloud (Azure)</option>
+                    <option value="Cloud (GCP)">Cloud (GCP)</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Java">Java</option>
+                    <option value="Python">Python</option>
+                    <option value="Databases">Databases</option>
+                    <option value="Git">Git</option>
+                    <option value="RPA">RPA</option>
+                </select>
+                <button id="manualAddBtn"><i class="fas fa-save"></i> Guardar pregunta</button>
+            </div>
+            <div class="form-row">
+                <textarea id="newAnswer" placeholder="Escribe la respuesta (opcional, puede editarse después)" rows="2"></textarea>
+            </div>
+        </div>
+    </div>
+    
+    <div id="faqList"></div>
+</div>
+
+<footer>Más de 600 preguntas. Puedes agregar las tuyas manualmente. Sin IA, sin dependencias externas.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
